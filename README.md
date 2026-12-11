@@ -55,18 +55,6 @@ A document-based chatbot that gives accurate, context-aware answers instead of h
 - 🤖 **LLM** for grounded generation
 - 📑 Automated information extraction from documents
 
-## RAG Pipeline
-
-```mermaid
-flowchart LR
-    A[💡 Real-world problem] --> B[📄 Chunk the data]
-    B --> C[🧬 Embed it]
-    C --> D[(🗄️ Vector DB)]
-    D --> E[🔍 Retrieve context]
-    E --> F[🤖 LLM]
-    F --> G[✅ Useful answer]
-    G -.feedback.-> A
-```
 ---
 
 ## 💼 What I've Done at JMR Infotech
